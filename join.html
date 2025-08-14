@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Us • Silverwing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="brand">SILVERWING</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rides.html">Rides</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a class="active" href="join.html">Join Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h2>Become a Member</h2>
+      <p class="lead">Fill this form and our moderators will reach out with onboarding details.</p>
+    </div>
+
+    <div class="card">
+      <form action="#" method="post">
+        <div>
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="phone">Phone / WhatsApp</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91-XXXXXXXXXX" required />
+        </div>
+        <div>
+          <label for="bike">Motorcycle Model</label>
+          <input id="bike" name="bike" type="text" placeholder="e.g., KTM 390, Classic 350" />
+        </div>
+        <div>
+          <label for="exp">Riding Experience</label>
+          <select id="exp" name="experience">
+            <option>Beginner (0–1 yr)</option>
+            <option>Intermediate (1–3 yrs)</option>
+            <option>Experienced (3+ yrs)</option>
+          </select>
+        </div>
+        <div>
+          <label for="msg">Anything we should know?</label>
+          <textarea id="msg" name="message" placeholder="Your note to the admins"></textarea>
+        </div>
+        <button type="submit">Request Membership</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>© 2025 Silverwing Riding Community</footer>
+</body>
+</html>
